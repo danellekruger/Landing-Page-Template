@@ -1,1 +1,84 @@
-<p>footer.component works!</p>
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Main Footer Content -->
+    <div class="footer-main">
+      <!-- Company Info -->
+      <div class="footer-section company-info">
+        <a routerLink="/" class="footer-logo">
+          <span class="logo-icon">⭓</span>
+          <span class="company-name">{{companyName}}</span>
+        </a>
+        <p class="tagline">{{companyTagline}}</p>
+        <p class="description">
+          We create beautiful digital experiences that help businesses grow and thrive in the modern world.
+        </p>
+        <div class="social-links">
+          <a
+            *ngFor="let social of socialLinks"
+            [href]="social.url"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-link"
+            [attr.aria-label]="social.label">
+            <span class="social-icon">{{getSocialIcon(social.icon)}}</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-section">
+        <h3 class="section-title">Quick Links</h3>
+        <ul class="footer-links">
+          <li *ngFor="let link of quickLinks">
+            <a [routerLink]="link.path" class="footer-link">{{link.label}}</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div class="footer-section">
+        <h3 class="section-title">Services</h3>
+        <ul class="footer-links">
+          <li *ngFor="let service of services">
+            <a [routerLink]="service.path" class="footer-link">{{service.label}}</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Newsletter -->
+      <div class="footer-section newsletter">
+        <h3 class="section-title">Stay Updated</h3>
+        <p class="newsletter-description">
+          Subscribe to our newsletter for the latest updates and insights.
+        </p>
+        <form class="newsletter-form" (submit)="subscribe($event)">
+          <div class="input-group">
+            <input
+              type="email"
+              placeholder="Your email address"
+              class="email-input"
+              required>
+            <button type="submit" class="submit-button">
+              <span class="submit-icon">→</span>
+            </button>
+          </div>
+          <p class="privacy-note">
+            We respect your privacy. Unsubscribe at any time.
+          </p>
+      </form>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <div class="copyright">
+        &copy; {{currentYear}} {{companyName}}. All rights reserved.
+      </div>
+      <div class="legal-links">
+        <a routerLink="/privacy" class="legal-link">Privacy Policy</a>
+        <a routerLink="/terms" class="legal-link">Terms of Service</a>
+        <a routerLink="/cookies" class="legal-link">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
