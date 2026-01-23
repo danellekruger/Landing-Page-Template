@@ -11,7 +11,7 @@ import { RouterModule } from '@angular/router';
 })
 export class HeaderComponent {
   isMenuOpen = false;
-  companyName = 'Elevate';
+  companyName = 'CDK Developments';
 
   navItems = [
     { label: 'Home', path: '/' },

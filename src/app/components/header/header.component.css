@@ -21,17 +21,17 @@
 }
 
 /* Logo */
-.logo-link {
+.logo-content {
   display: flex;
   align-items: center;
+  gap: 12px;
   text-decoration: none;
-  gap: 0.5rem;
 }
 
-.logo-icon {
-  font-size: 1.8rem;
-  color: #4f46e5;
-  line-height: 1;
+.logo-image {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
 }
 
 .logo-text {
