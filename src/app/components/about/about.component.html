@@ -1,1 +1,51 @@
-<p>about.component works!</p>
+<section class="about" id="about">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-subtitle">About Us</span>
+      <h2 class="section-title">Crafting Digital Excellence Since 2018</h2>
+      <p class="section-description">We're passionate about creating digital solutions that make a real impact on businesses and their customers.</p>
+    </div>
+
+    <div class="about-content">
+      <div class="about-image">
+        <div class="image-wrapper">
+          <div class="about-img-placeholder">
+            <i class="fas fa-users"></i>
+            <p>Our Team at Work</p>
+          </div>
+          <div class="experience-badge">
+            <span class="years">5+</span>
+            <span class="label">Years Experience</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-text">
+        <h3>We Transform Ideas Into Digital Reality</h3>
+        <p>At our core, we believe that great digital experiences should be both beautiful and functional. Our team of designers and developers work together to create solutions that not only look amazing but also deliver real results.</p>
+
+        <div class="features">
+          <div class="feature" *ngFor="let feature of features">
+            <div class="feature-icon">
+              <i [class]="feature.icon"></i>
+            </div>
+            <div class="feature-content">
+              <h4>{{ feature.title }}</h4>
+              <p>{{ feature.description }}</p>
+            </div>
+          </div>
+        </div>
+
+        <a href="#contact" class="btn-about">Learn More About Us</a>
+      </div>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card" *ngFor="let stat of stats">
+        <i [class]="stat.icon"></i>
+        <h4>{{ stat.value }}</h4>
+        <p>{{ stat.label }}</p>
+      </div>
+    </div>
+  </div>
+</section>

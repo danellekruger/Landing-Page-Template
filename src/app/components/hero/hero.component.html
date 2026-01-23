@@ -1,1 +1,30 @@
-<p>hero.component works!</p>
+<section class="hero" id="home">
+  <div class="hero-container">
+    <div class="hero-content">
+      <h1 class="hero-title">Transform Your Business with <span class="highlight">Digital Excellence</span></h1>
+      <p class="hero-subtitle">We create stunning digital experiences that drive growth, engage customers, and elevate your brand.</p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn btn-primary">Get Started</a>
+        <a href="#portfolio" class="btn btn-secondary">View Our Work</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat" *ngFor="let stat of stats">
+          <span class="stat-number">{{ stat.current }}+</span>
+          <span class="stat-label">{{ stat.label }}</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="floating-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+      </div>
+      <!-- Use a placeholder or your own image -->
+      <div class="hero-img-placeholder">
+        <i class="fas fa-laptop-code"></i>
+        <p>Digital Solutions Illustration</p>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,1 +1,45 @@
-<p>portfolio.component works!</p>
+<section class="portfolio" id="portfolio">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-subtitle">Our Work</span>
+      <h2 class="section-title">Featured Projects</h2>
+      <p class="section-description">Explore our recent work that showcases our expertise and creativity.</p>
+    </div>
+
+    <div class="portfolio-filter">
+      <button
+        *ngFor="let filter of filters"
+        class="filter-btn"
+        [class.active]="activeFilter === filter.id"
+        (click)="setFilter(filter.id)">
+        {{ filter.label }}
+      </button>
+    </div>
+
+    <div class="portfolio-grid">
+      <div class="portfolio-item" *ngFor="let item of filteredItems" [attr.data-category]="item.category">
+        <div class="portfolio-image">
+          <div class="portfolio-img-placeholder">
+            <i class="fas fa-laptop"></i>
+            <p>{{ item.title }}</p>
+          </div>
+          <div class="portfolio-overlay">
+            <div class="overlay-content">
+              <h4>{{ item.title }}</h4>
+              <p>{{ item.description }}</p>
+              <a href="#contact" class="view-project">View Project</a>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-info">
+          <h3>{{ item.title }}</h3>
+          <span class="category">{{ item.categoryName }}</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="portfolio-cta">
+      <p>Want to see more of our work? <a href="#contact" class="cta-link">Request our full portfolio</a></p>
+    </div>
+  </div>
+</section>

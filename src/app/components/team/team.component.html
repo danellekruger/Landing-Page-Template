@@ -1,1 +1,35 @@
-<p>team.component works!</p>
+<section class="team" id="team">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-subtitle">Our Team</span>
+      <h2 class="section-title">Meet Our Experts</h2>
+      <p class="section-description">A talented team of professionals dedicated to delivering exceptional results.</p>
+    </div>
+
+    <div class="team-grid">
+      <div class="team-member" *ngFor="let member of teamMembers">
+        <div class="member-image">
+          <div class="member-img-placeholder">
+            <i class="fas fa-user"></i>
+          </div>
+          <div class="member-social">
+            <a href="#" *ngFor="let social of member.social">
+              <i [class]="'fab fa-' + social"></i>
+            </a>
+          </div>
+        </div>
+        <div class="member-info">
+          <h3>{{ member.name }}</h3>
+          <span class="member-role">{{ member.role }}</span>
+          <p>{{ member.description }}</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="team-cta">
+      <h3>Want to join our team?</h3>
+      <p>We're always looking for talented individuals to join our growing team.</p>
+      <a href="#contact" class="btn-team">View Open Positions</a>
+    </div>
+  </div>
+</section>
