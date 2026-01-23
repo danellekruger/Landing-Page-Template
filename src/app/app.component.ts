@@ -8,11 +8,12 @@ import { ServicesComponent } from "./components/services/services.component";
 import { TestimonialsComponent } from "./components/testimonials/testimonials.component";
 import { TeamComponent } from "./components/team/team.component";
 import { ContactComponent } from "./components/contact/contact.component";
+import { PortfolioComponent } from "./components/portfolio/portfolio.component";
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [RouterOutlet, HeaderComponent, FooterComponent, HeroComponent, AboutComponent, ServicesComponent, TestimonialsComponent, TeamComponent, ContactComponent],
+  imports: [RouterOutlet, HeaderComponent, FooterComponent, HeroComponent, AboutComponent, ServicesComponent, TestimonialsComponent, TeamComponent, ContactComponent, PortfolioComponent],
   templateUrl: './app.component.html',
   styleUrl: './app.component.css'
 })
